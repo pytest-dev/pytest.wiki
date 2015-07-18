@@ -4,6 +4,7 @@
 ## Attendees
 
 * Brianna (pfctdayelise)
+* Raphael (hackebrot)
 * ...
 
 ## Possible tasks
