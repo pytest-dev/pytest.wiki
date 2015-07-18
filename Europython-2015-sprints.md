@@ -5,6 +5,7 @@
 
 * Brianna (pfctdayelise)
 * Raphael (hackebrot)
+* Florian (The Compiler)
 * ...
 
 ## Possible tasks
