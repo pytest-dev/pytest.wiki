@@ -17,4 +17,5 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Parametrize tasks #638, #719, #750, #751, #759 Brianna
 * Skipif markers display wrong message #666, #863 Raphael
 * Review/merge existing PRs
+* Vendor `pluggy`/discuss what's wanted for `2.8` release
 * ...
