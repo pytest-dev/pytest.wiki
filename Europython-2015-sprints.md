@@ -7,6 +7,7 @@
 * Brianna (pfctdayelise)
 * Raphael (hackebrot)
 * Florian (The Compiler)
+* Floris (flub/@flubdevork)
 * ...
 
 ## Possible tasks
