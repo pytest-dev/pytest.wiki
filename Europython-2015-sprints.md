@@ -18,4 +18,5 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Review/merge existing PRs
 * Vendor `pluggy`/discuss what's wanted for `2.8` release
 * evaluate numpy.testing output with pytest
+* Create a pytest plugin for kivy (Raphael)
 * ...
