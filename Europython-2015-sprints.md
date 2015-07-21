@@ -8,6 +8,7 @@
 * Raphael (hackebrot)
 * Florian (The Compiler)
 * Floris (flub/@flubdevork)
+* Andreas (pelme/@andreaspelme)
 * ...
 
 ## Possible tasks
