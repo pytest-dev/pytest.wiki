@@ -15,7 +15,7 @@
 
 If you see a suitable looking issue or have a pet bug you'd like fixed, add it here. If you want to work on one of these, add your name after it.
 
-* Parametrize tasks #638, #719, #750, #751, #759 Brianna
+* Parametrize tasks #638, #719, #750, #751, #759 Brianna (#714 might be related (Bruno))
 * Review/merge existing PRs
 * Vendor `pluggy`/discuss what's wanted for `2.8` release
 * evaluate numpy.testing output with pytest
