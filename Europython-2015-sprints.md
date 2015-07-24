@@ -22,6 +22,7 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Create a Cookiecutter template for Pytest Plugins (Andreas, Raphael)
 * Create a pytest plugin for kivy (Raphael)
 * Is there a page that lists maintainers of different plugins, which ones need maintainers?
+* Add Training page to website
 * Blog setup (Andreas)
 * ...
 
