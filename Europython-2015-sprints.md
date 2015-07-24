@@ -21,4 +21,8 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * evaluate numpy.testing output with pytest
 * Create a Cookiecutter template for Pytest Plugins (Andreas, Raphael)
 * Create a pytest plugin for kivy (Raphael)
+* Is there a page that lists maintainers of different plugins, which ones need maintainers?
+* Blog setup (Andreas)
 * ...
+
+We need to add 'easy' tags to the pytest issue tracker. But a good place to look for easier bugs may be the issue trackers of pytest plugins!
