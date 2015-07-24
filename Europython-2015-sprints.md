@@ -9,6 +9,7 @@
 * Florian (The Compiler)
 * Floris (flub/@flubdevork)
 * Andreas (pelme/@andreaspelme)
+* Javier (graffic/@graffic)
 * ...
 
 ## Possible tasks
