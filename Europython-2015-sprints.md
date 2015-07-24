@@ -26,4 +26,6 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Blog setup (Andreas)
 * ...
 
-We need to add 'easy' tags to the pytest issue tracker. But a good place to look for easier bugs may be the issue trackers of pytest plugins!
+We need to add 'easy' tags to the pytest issue tracker.  Some issues are labelled as "task" currently with the intention of being not too hard to get started on.
+
+A good place to look for easier bugs may be the issue trackers of pytest plugins!
