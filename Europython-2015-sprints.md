@@ -20,7 +20,7 @@
 * Jan #2 - #759
 * Maarten - deprecating gentest/lack of setuptools issue
 * Lisa - #714
-* Maarten # Missing example test #753 
+* Maarten Missing example test #753, no fix yet added some comments on issue #753 and pull request #887 for small change. 
 * ...
 
 ## Possible tasks
