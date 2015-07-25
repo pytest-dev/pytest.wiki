@@ -4,7 +4,7 @@
 
 ## Attendees
 
-* Brianna (pfctdayelise) - helping others
+* Brianna (pfctdayelise) - helping others/annotating issues
 * Raphael (hackebrot) - cookiecutter template for pytest plugins
 * Florian (The Compiler) -  helping pylint remove "pytest"
 * Floris (flub/@flubdevork) - PRs
@@ -27,17 +27,19 @@
 
 If you see a suitable looking issue or have a pet bug you'd like fixed, add it here. If you want to work on one of these, add your name after it.
 
-* Parametrize tasks #638, #719, #750, #751, #759 Brianna (#714 might be related (Bruno))
 * Review/merge existing PRs
 * Vendor `pluggy`/discuss what's wanted for `2.8` release
 * evaluate numpy.testing output with pytest
-* Create a Cookiecutter template for Pytest Plugins (Andreas, Raphael)
 * Create a pytest plugin for kivy (Raphael)
 * Is there a page that lists maintainers of different plugins, which ones need maintainers?
 * Add Training page to website
 * Generate flow diagram of pytest hook functions
 * Blog setup (Andreas)
+* #138 - add better support for chained assertions (available since python 3.4)
+* #288 - make a "testresult" fixture available as a plugin or core
+* #344 - add ability to pass command line options to doctests, when executing doctests
 * ...
+
 
 **https://github.com/pytest-dev/pytest/labels/easy**
 
