@@ -4,11 +4,22 @@
 
 ## Attendees
 
-* Brianna (pfctdayelise)
-* Raphael (hackebrot)
-* Florian (The Compiler)
-* Floris (flub/@flubdevork)
-* Andreas (pelme/@andreaspelme)
+* Brianna (pfctdayelise) - helping others
+* Raphael (hackebrot) - cookiecutter template for pytest plugins
+* Florian (The Compiler) -  helping pylint remove "pytest"
+* Floris (flub/@flubdevork) - PRs
+* Andreas (pelme/@andreaspelme) - pytest-django issues
+* Rob - converting pyglet to use pytest
+* Michael -
+* Hans - 
+* Jakub - #683
+* Jan #1 - #751
+* Alexander - learning to use pytest
+* Christian - deprecating gentest/lack of setuptools issue
+* Omar - PyCharm freezing issue
+* Jan #2 - #759
+* Maarten - deprecating gentest/lack of setuptools issue
+* Lisa - #714
 * ...
 
 ## Possible tasks
@@ -25,8 +36,6 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Add Training page to website
 * Generate flow diagram of pytest hook functions
 * Blog setup (Andreas)
-* #751 should be approachable
-* Also #714
 * ...
 
 **https://github.com/pytest-dev/pytest/labels/easy**
