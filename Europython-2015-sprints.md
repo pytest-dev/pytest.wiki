@@ -38,6 +38,7 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * #138 - add better support for chained assertions (available since python 3.4)
 * #288 - make a "testresult" fixture available as a plugin or core
 * #344 - add ability to pass command line options to doctests, when executing doctests
+* #527 - Show reason for skips in verbose mode on the terminal
 * ...
 
 
