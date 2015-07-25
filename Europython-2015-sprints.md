@@ -25,6 +25,7 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Add Training page to website
 * Generate flow diagram of pytest hook functions
 * Blog setup (Andreas)
+* #751 should be approachable
 * ...
 
 We need to add 'easy' tags to the pytest issue tracker.  Some issues are labelled as "task" currently with the intention of being not too hard to get started on.
