@@ -23,6 +23,7 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * Create a pytest plugin for kivy (Raphael)
 * Is there a page that lists maintainers of different plugins, which ones need maintainers?
 * Add Training page to website
+* Generate flow diagram of pytest hook functions
 * Blog setup (Andreas)
 * ...
 
