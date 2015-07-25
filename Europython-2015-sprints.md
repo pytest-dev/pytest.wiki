@@ -39,11 +39,14 @@ If you see a suitable looking issue or have a pet bug you'd like fixed, add it h
 * #288 - make a "testresult" fixture available as a plugin or core
 * #344 - add ability to pass command line options to doctests, when executing doctests
 * #527 - Show reason for skips in verbose mode on the terminal
+* #578 -  UnicodeDecodeError masks SyntaxError on discovery
 * ...
 
 
 **https://github.com/pytest-dev/pytest/labels/easy**
 
-We need to add 'easy' tags to the pytest issue tracker.  Some issues are labelled as "task" currently with the intention of being not too hard to get started on.
+'Easy' and 'task' issues are good to look at if you are contributing the first time! 
+
+There are quite a few issues relating to running of doctests in case you have experience there.
 
 A good place to look for easier bugs may be the issue trackers of pytest plugins!
