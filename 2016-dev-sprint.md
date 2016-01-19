@@ -20,6 +20,7 @@ Funding sources:
  * contribitors' employers may be persuaded to sponsor
 
 Crowdfunding fundraiser to cover costs for travel, lodging and food for participants. Target ~ 4000 EUR.
+Probably worth discussing with Django Software Foundation and PSF for tips/to see what worked for them.
 
 Merlinux can cover administration for receiving funds.
 
