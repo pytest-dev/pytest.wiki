@@ -26,6 +26,7 @@ Merlinux can cover administration for receiving funds.
 Platform options:
  * Kickstarter
  * Indiegogo
+ * https://www.betterplace.org/en
  * http://funding.openinitiative.com/
 
 Possible crowdfunding 'rewards':
