@@ -1,10 +1,10 @@
 Tentative date:  20-26th June
 Location: Freiburg, Germany ([map](https://www.openstreetmap.org/?mlat=47.983333&mlon=7.85&zoom=12#map=6/48.763/7.844))
-Purpose: pytest-3.0 and a major new revision of the xdist plugin? Cleaning up wards, introducing new features (to be continued ...)
+Purpose: pytest-3.0 and a major new revision of the xdist plugin? Cleaning up warts, introducing new features (to be continued ...)
 
 Intending to attend: 
    * Holger - Germany
-   * Florian - Germany
+   * Florian - Switzerland
    * Bruno - Brazil
    * Omar - Germany
    * Andreas - Sweden
