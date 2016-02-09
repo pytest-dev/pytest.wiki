@@ -1,7 +1,15 @@
 
 attendants:
 
-    name               arr    depart   accomodation
-    ------------------------------------------------
-
-    Holger Krekel      19th   26th     private
+    name               arr    depart   accomodation  travelcost
+    -----------------------------------------------------------
+    Andreas Pelme
+    Brianna Laugher
+    Bruno Oliveira
+    Dave Hunt
+    Floris Bruhin
+    Florian Bruynooghe
+    Holger Krekel      19th   26th     private         0
+    Omar Kohl
+    Raphael Pierzina
+    Tom Viner
