@@ -7,8 +7,8 @@ attendants:
     Brianna Laugher
     Bruno Oliveira
     Dave Hunt
-    Floris Bruhin
-    Florian Bruynooghe
+    Florian Bruhin
+    Floris Bruynooghe
     Holger Krekel      19th   26th     private         0
     Omar Kohl
     Raphael Pierzina
