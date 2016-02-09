@@ -1,8 +1,8 @@
 
 attendants:
 
-    name               arr    depart   accomodation  travelcost
-    -----------------------------------------------------------
+    name               arr    depart   accomodation  travelcost funding
+    --------------------------------------------------------------------
     Andreas Pelme
     Brianna Laugher
     Bruno Oliveira
