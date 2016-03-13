@@ -35,7 +35,7 @@ attendant planning:
 
 ## Travel, getting To Freiburg
 
-You can fly to Frankfurt (FRA), Basel (BSL), Zurich (ZRH) or Stuttgart (STR) and take a train which gets you two Freiburg each in below 3 hours. The destination is "Freiburg (im Breisgau) Hauptbahnhof".  You can use the [Deutsche Bahn english Website](http://www.bahn.de/p_en/view/index.shtml) to book your train travel.  Such train tickets usually include a free ride with the public transport system after you arrived (marked as "+city" on your train ticket). If you need help contact holger. 
+You can fly to Frankfurt (FRA), Basel (BSL), Zurich (ZRH) or Stuttgart (STR) and take a train which gets you to Freiburg each in below 3 hours. The destination is "Freiburg (im Breisgau) Hauptbahnhof".  You can use the [Deutsche Bahn english Website](http://www.bahn.de/p_en/view/index.shtml) to book your train travel.  Such train tickets usually include a free ride with the public transport system after you arrived (marked as "+city" on your train ticket). If you need help contact holger. 
 
 ## Food
 
