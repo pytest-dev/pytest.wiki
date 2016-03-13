@@ -31,7 +31,7 @@ attendant planning:
     Raphael Pierzina
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby
-    Tom Viner
+    Tom Viner                             18th   25th     £101          tba
 
 ## Travel, getting To Freiburg
 
