@@ -22,8 +22,8 @@ attendant planning:
     Brianna Laugher
     Bruno Oliveira                       ~18th  ~26th    ~$600          shared/wanted
     Danielle Jenkins/Splunk
-    Dave Hunt/Mozilla                17th/18th   30th?    40-50 EUR     shared/wanted (but I might snore!)
-    Florian Bruhin
+    Dave Hunt/Mozilla
+    Florian Bruhin                   17th/18th   30th?    40-50 EUR     shared/wanted (but I might snore!)
     Floris Bruynooghe/Abilisoft
     Holger Krekel                         18th   25th     0             private         
     Omar Kohl                                             0             private
