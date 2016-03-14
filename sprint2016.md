@@ -27,7 +27,7 @@ attendant planning:
     Floris Bruynooghe/Abilisoft
     Holger Krekel                         18th   25th     0             private         
     Omar Kohl                                             0             private
-    Oliver Bestwalter/Avira  
+    Oliver Bestwalter/Avira               19th   26th     0             private
     Raphael Pierzina
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby
