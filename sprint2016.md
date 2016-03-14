@@ -30,7 +30,7 @@ attendant planning:
     Oliver Bestwalter/Avira               19th   26th     0             private
     Raphael Pierzina
     Ronny Pfannschmidt/Redhat
-    Stephan Obermann/Dolby
+    Stephan Obermann/Dolby               ~18th  ~26th
     Tom Viner                             18th   25th     £101          tba
 
 ## Travel, getting To Freiburg
