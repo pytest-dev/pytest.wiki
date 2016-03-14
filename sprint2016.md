@@ -20,7 +20,7 @@ attendant planning:
     Andreas Pelme/Personalkollen
     Anthony Wang/Splunk
     Brianna Laugher
-    Bruno Oliveira
+    Bruno Oliveira                       ~18th  ~26th    ~$600          shared/wanted
     Danielle Jenkins/Splunk
     Dave Hunt/Mozilla
     Florian Bruhin
