@@ -17,7 +17,7 @@ attendant planning:
     name                                  arr    depart   travelcost    accomodation
     ----------------------------------------------------------------------------------
     Anatoly Bubenkoff/Innovative Travel
-    Andreas Pelme/Personalkollen
+    Andreas Pelme/Personalkollen          19th   26th     0             tba
     Anthony Wang/Splunk
     Brianna Laugher                     9/20th  25/26th  AU$2080*       shared/wanted
     Bruno Oliveira                       ~18th  ~26th    ~$600          shared/wanted
