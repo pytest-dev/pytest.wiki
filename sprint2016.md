@@ -1,8 +1,6 @@
 # Python Testing sprint organisation Wiki Page
 
-## For attendants: please try fill in details for your travel and accomodation plans until Mar 17th. 
-
-It's very likely the sprint venue will be at the [Black Forest hostel](https://www.google.de/maps/place/Black+Forest+Hostel/@47.9919053,7.8559811,17z/data=!4m6!1m3!3m2!1s0x47911c97b6ad3853:0x71ee191779bccd79!2sBlack+Forest+Hostel!3m1!1s0x47911c97b6ad3853:0x71ee191779bccd79) so if you look at hotels or AirBNB it's good to stay not too far away.  Freiburg is a 200K people city and it's easy to get around the city by public transport so even being 5 kms away is no problem but it's a good idea anyway to stay somewhat within the inner city part (the black forest hostel itself part of that). 
+## For attendants: please try fill in details for your travel and accomodation plans ASAP. 
 
 Some hints on the columns for the table below:
 
@@ -25,7 +23,7 @@ attendant planning:
     Dave Hunt/Mozilla                     19th   25th     0             private
     Florian Bruhin                   17th/18th   30th?    40-50 EUR     shared/wanted (but I might snore!)
     Floris Bruynooghe/Abilisoft
-    Holger Krekel                         18th   25th     0             private         
+    Holger Krekel                         18th   26th     0             private         
     Omar Kohl                                             0             private
     Oliver Bestwalter/Avira               19th   26th     0             private
     Raphael Pierzina
@@ -35,13 +33,36 @@ attendant planning:
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
+## Sprint place 
+
+The sprint will take place at "Haus am Schönberg",  Zechenweg 6, 79111 Freiburg, Germany.
+We'll have a 68qm room plus access to a nice garden.  We can use this place from Monday,
+20th June till Saturday, 25th June.  For anyone arriving earlier or staying later than that
+we can use Holger's living room or other places.
+
+## Accomodation
+
+You can book any hotel in the city center of Freiburg im Breisgau and
+then take a train which takes five minutes to get to the sprint place
+each day.  The sprint place "Haus am Schoenberg" itself has a list of
+accomodation places which are somewhat close (walking distance mostly):
+http://haus-am-schoenberg.de/wp-content/uploads/2016/01/Unterkunftsliste-16-01.pdf
+
 ## Travel, getting To Freiburg (im Breisgau)
 
-You can fly to Frankfurt (FRA), Basel (BSL), Zurich (ZRH) or Stuttgart (STR) and take a train which gets you to Freiburg each in below 3 hours. The destination is "Freiburg (im Breisgau) Hauptbahnhof".  You can use the [Deutsche Bahn english Website](http://www.bahn.de/p_en/view/index.shtml) to book your train travel.  Such train tickets usually include a free ride with the public transport system after you arrived (marked as "+city" on your train ticket). If you need help contact holger. 
+The closes airport is BSL (Basel) from which you can take an airport bus to Freiburg which takes around 60 minutes.  You can also fly to Frankfurt (FRA), Zurich (ZRH) or Stuttgart (STR) and
+take a train from there, all taking less than 3 hours.  The destination
+is "Freiburg (im Breisgau) Hauptbahnhof".  You can use the [Deutsche
+Bahn english Website](http://www.bahn.de/p_en/view/index.shtml) to book
+your train travel.  Such train tickets usually include a free ride with
+the public transport system after you arrived (marked as "+city" on your
+train ticket). If you need help contact holger. 
+
+
 
 ## Food
 
-Depending on details we will have have lunch and coffee/tea at the sprint venue during the day. Dinner we will typically do out and, depending on budget, can be paid for from the sprint budget. 
+Depending on details we will have have lunch and coffee/tea at the sprint venue during the day. Dinner we will typically do in the city.
 
 ## remaining questions
 
