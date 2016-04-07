@@ -16,7 +16,6 @@ attendant planning:
     ----------------------------------------------------------------------------------
     Anatoly Bubenkoff/Innovative Travel
     Andreas Pelme/Personalkollen          19th   26th     0             tba
-    Anthony Wang/Splunk
     Brianna Laugher                     9/20th  25/26th  AU$2080*       shared/wanted
     Bruno Oliveira                       ~18th  ~26th    ~$600          shared/wanted
     Danielle Jenkins/Splunk
@@ -30,6 +29,7 @@ attendant planning:
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby               ~18th  ~26th
     Tom Viner                             18th   25th     £101          tba
+    NN/Splunk
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
