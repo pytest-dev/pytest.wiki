@@ -29,6 +29,7 @@ attendant planning:
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby               ~18th  ~26th
     Tom Viner                             18th   25th     £101          tba
+    Vasily Kuznetsov                      19th   25th     0             shared/wanted (private possible)
     NN/Splunk
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
