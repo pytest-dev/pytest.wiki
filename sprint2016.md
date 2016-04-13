@@ -27,7 +27,8 @@ attendant planning:
     Oliver Bestwalter/Avira               19th   26th     0             private
     Raphael Pierzina
     Ronny Pfannschmidt/Redhat
-    Stephan Obermann/Dolby               ~18th  ~26th
+    Stephan Obermann/Dolby                19th   26th                   private
+    Andrzej Ostrowski/Dolby               19th   26th                   private
     Tom Viner                             18th   25th     £101          tba
     Vasily Kuznetsov                      19th   25th     0             shared/wanted (private possible)
     NN/Splunk
