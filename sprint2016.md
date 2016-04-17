@@ -17,7 +17,7 @@ attendant planning:
     Anatoly Bubenkoff/Innovative Travel
     Andreas Pelme/Personalkollen          19th   26th     0             tba
     Brianna Laugher                     9/20th  25/26th  AU$2080*       shared/wanted
-    Bruno Oliveira                        17th   27th     $700          shared/wanted
+    Bruno Oliveira                        17th   27th     $700          private
     Danielle Jenkins/Splunk
     Dave Hunt/Mozilla                     19th   25th     0             private
     Florian Bruhin                   17th/18th   30th?    40-50 EUR     shared/wanted (but I might snore!)
