@@ -21,7 +21,7 @@ attendant planning:
     Danielle Jenkins/Splunk
     Dave Hunt/Mozilla                     19th   25th     0             private
     Florian Bruhin                   17th/18th   30th?    40-50 EUR     shared/wanted (but I might snore!)
-    Floris Bruynooghe/Cobe.io              18h   26th (similar to Tom?) shared/wanted (private possible)
+    Floris Bruynooghe/Cobe.io              18h   26th     €203          shared/wanted (private possible)
     Holger Krekel                         18th   26th     0             private         
     Omar Kohl                                             0             private
     Oliver Bestwalter/Avira               19th   26th     0             private
