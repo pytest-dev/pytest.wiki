@@ -25,7 +25,7 @@ attendant planning:
     Holger Krekel                         18th   26th     0             private         
     Omar Kohl                                             0             private
     Oliver Bestwalter/Avira               19th   26th     0             private
-    Raphael Pierzina
+    Raphael Pierzina/FanDuel              19th   25th     0             private
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby                19th   26th                   private
     Andrzej Ostrowski/Dolby               19th   26th                   private
