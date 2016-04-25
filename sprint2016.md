@@ -25,6 +25,7 @@ attendant planning:
     Floris Bruynooghe/Cobe.io              18h   26th     €203          shared/wanted (private possible)
     Holger Krekel                         18th   26th     0             private         
     Omar Kohl                                             0             private
+    Oleg Pidsadnyi/Paylogic               19th   25th     0-€125        shared/wanted
     Oliver Bestwalter/Avira               19th   26th     0             private
     Raphael Pierzina/FanDuel              19th   25th     0             private
     Ronny Pfannschmidt/Redhat
