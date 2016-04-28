@@ -1,10 +1,10 @@
 # Python Testing sprint organisation Wiki Page
 
-## For attendants: please try fill in details for your travel and accomodation plans ASAP. 
+## For attendants: please try fill in details for your travel and accommodation plans ASAP. 
 
 Some hints on the columns for the table below:
 
-**Accomodation**: If you are interested in sharing a flat with multiple rooms fill ``shared/wanted`` in the accomodation column. We'll see to get everyone their own room in such a setting and Merlinux/Holger will then see to organize such a flat or two. 
+**Accommodation**: If you are interested in sharing a flat with multiple rooms fill ``shared/wanted`` in the accommodation column. We'll see to get everyone their own room in such a setting and Merlinux/Holger will then see to organize such a flat or two. 
 
 **Travel Cost**: If you need travel cost funding please fill in the estimated or real cost. 
 
@@ -12,7 +12,7 @@ Some hints on the columns for the table below:
 
 attendant planning:
 
-    name                                  arr    depart   travelcost    accomodation
+    name                                  arr    depart   travelcost    accommodation
     ----------------------------------------------------------------------------------
     Anatoly Bubenkoff/Innovative Travel
     Andreas Pelme/Personalkollen          19th   26th     0             tba
@@ -44,12 +44,12 @@ We'll have a 68qm room plus access to a nice garden.  We can use this place from
 20th June till Saturday, 25th June.  For anyone arriving earlier or staying later than that
 we can use Holger's living room or other places.
 
-## Accomodation
+## Accommodation
 
 You can book any hotel in the city center of Freiburg im Breisgau and
 then take a train which takes five minutes to get to the sprint place
 each day.  The sprint place "Haus am Schoenberg" itself has a list of
-accomodation places which are somewhat close (walking distance mostly):
+accommodation places which are somewhat close (walking distance mostly):
 http://haus-am-schoenberg.de/wp-content/uploads/2016/01/Unterkunftsliste-16-01.pdf
 
 ## Travel, getting To Freiburg (im Breisgau)
