@@ -31,6 +31,7 @@ attendant planning:
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby                19th   26th                   private
     Andrzej Ostrowski/Dolby               19th   26th                   private
+    Steffen Allner/gocept                 19th   26th                   private
     Tom Viner                             18th   25th     £101          tba
     Vasily Kuznetsov                      19th   25th     0             private
     NN/Splunk
