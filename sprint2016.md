@@ -35,6 +35,7 @@ attendant planning:
     Steffen Allner/gocept                 19th   26th                   private
     Tom Viner                             18th   25th     £101          tba
     Vasily Kuznetsov/Eyeo                 19th   25th     0             private
+    Stefan Farmbauer                      19th   25th     0             private
     NN/Splunk
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
