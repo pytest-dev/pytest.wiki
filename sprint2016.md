@@ -34,7 +34,7 @@ attendant planning:
     Andrzej Ostrowski/Dolby               19th   26th                   private
     Steffen Allner/gocept                 19th   26th                   private
     Tom Viner                             18th   25th     £101          tba
-    Vasily Kuznetsov/Eyeo                 19th   25th     0             private
+    Vasily Kuznetsov/Eyeo                 19th   26th     0             private
     Stefan Farmbauer                      19th   25th     0             private
     NN/Splunk
     Thomas Lotze                          18th   21st     €0–€150      shared/wanted
