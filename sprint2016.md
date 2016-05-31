@@ -38,6 +38,8 @@ attendant planning:
     Stefan Farmbauer                      19th   25th     0             private
     NN/Splunk
     Thomas Lotze                          18th   21st     €0–€150      shared/wanted
+    Sebastian Noack/Eyeo                  23th   26th     0            private
+    Jon Sonesen/Eyeo                      23th   26th     0            private
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
