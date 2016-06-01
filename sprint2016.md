@@ -14,7 +14,6 @@ attendant planning:
 
     name                                  arr    depart   travelcost    accommodation
     ----------------------------------------------------------------------------------
-    Anatoly Bubenkoff/Innovative Travel
     Andreas Pelme/Personalkollen          19th   26th     0             tba
     Ana Ribeiro                           20th   27th     €200          shared/wanted
     Brianna Laugher                     9/20th  25/26th  AU$2080*       shared/wanted
