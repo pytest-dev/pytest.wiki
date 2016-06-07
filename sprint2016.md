@@ -20,7 +20,7 @@ attendant planning:
     Bruno Oliveira                        17th   27th     $1022      xxx       private
     Daniel Hahler                         18th   25th     €70        xxx       shared/wanted
     Danielle Jenkins/Splunk             
-    Dave Hunt/Mozilla                     19th   25th     0          xxx       private
+    Dave Hunt/Mozilla                     19th   25th     0          all       private
     Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
     Floris Bruynooghe/Cobe.io              18h   26th     €203       xxx       shared/wanted (private possible)
     Holger Krekel                         18th   26th     0          no-pork   private         
