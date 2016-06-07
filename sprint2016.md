@@ -12,33 +12,33 @@ Some hints on the columns for the table below:
 
 attendant planning:
 
-    name                                  arr    depart   travelcost    food        accommodation
+    name                                  arr    depart   travelcost food      accommodation
     ----------------------------------------------------------------------------------------------
-    Andreas Pelme/Personalkollen          19th   26th     0             xxx         tba
-    Ana Ribeiro                           20th   27th     €200          xxx         shared/wanted
-    Brianna Laugher                     9/20th  25/26th  AU$2080*       xxx         shared/wanted
-    Bruno Oliveira                        17th   27th     $1022         xxx         private
-    Daniel Hahler                         18th   25th     €70           xxx         shared/wanted
-    Danielle Jenkins/Splunk               
-    Dave Hunt/Mozilla                     19th   25th     0             xxx         private
-    Florian Bruhin                   17th/18th   30th?    40-50 EUR     xxx         shared/wanted (but I might snore!)
-    Floris Bruynooghe/Cobe.io              18h   26th     €203          xxx         shared/wanted (private possible)
-    Holger Krekel                         18th   26th     0             no-pork     private         
-    Omar Kohl                                             0             xxx         private
-    Oleg Pidsadnyi/Paylogic               19th   25th     0-€125        xxx         shared/wanted
-    Oliver Bestwalter/Avira               19th   26th     0             xxx         private
-    Raphael Pierzina/FanDuel              19th   25th     0             xxx         private
+    Andreas Pelme/Personalkollen          19th   26th     0          xxx       tba
+    Ana Ribeiro                           20th   27th     €200       xxx       shared/wanted
+    Brianna Laugher                     9/20th  25/26th  AU$2080*    xxx       shared/wanted
+    Bruno Oliveira                        17th   27th     $1022      xxx       private
+    Daniel Hahler                         18th   25th     €70        xxx       shared/wanted
+    Danielle Jenkins/Splunk             
+    Dave Hunt/Mozilla                     19th   25th     0          xxx       private
+    Florian Bruhin                   17th/18th   30th?    40-50 EUR  xxx       shared/wanted (but I might snore!)
+    Floris Bruynooghe/Cobe.io              18h   26th     €203       xxx       shared/wanted (private possible)
+    Holger Krekel                         18th   26th     0          no-pork   private         
+    Omar Kohl                                             0          xxx       private
+    Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
+    Oliver Bestwalter/Avira               19th   26th     0          xxx       private
+    Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
     Ronny Pfannschmidt/Redhat
-    Stephan Obermann/Dolby                19th   26th                   xxx         private
-    Andrzej Ostrowski/Dolby               19th   26th                   xxx         private
-    Steffen Allner/gocept                 19th   26th                   xxx         private
-    Tom Viner                             18th   25th     £101          xxx         tba
-    Vasily Kuznetsov/Eyeo                 19th   26th     0             xxx         private
-    Stefan Farmbauer                      19th   25th     0             xxx         private
+    Stephan Obermann/Dolby                19th   26th                xxx       private
+    Andrzej Ostrowski/Dolby               19th   26th                xxx       private
+    Steffen Allner/gocept                 19th   26th                xxx       private
+    Tom Viner                             18th   25th     £101       xxx       tba
+    Vasily Kuznetsov/Eyeo                 19th   26th     0          xxx       private
+    Stefan Farmbauer                      19th   25th     0          xxx       private
     NN/Splunk
-    Thomas Lotze                          18th   21st     €0–€150       xxx         shared/wanted
-    Sebastian Noack/Eyeo                  23th   26th     0             xxx         private
-    Jon Sonesen/Eyeo                      23th   26th     0             xxx         private
+    Thomas Lotze                          18th   21st     €0–€150    xxx       shared/wanted
+    Sebastian Noack/Eyeo                  23th   26th     0          xxx       private
+    Jon Sonesen/Eyeo                      23th   26th     0          xxx       private
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
