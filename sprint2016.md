@@ -35,7 +35,7 @@ attendant planning:
     Tom Viner                             18th   25th     £101       xxx       tba
     Vasily Kuznetsov/Eyeo                 19th   26th     0          xxx       private
     Stefan Farmbauer                      19th   25th     0          xxx       private
-    NN/Splunk
+    Ted Xiao/Splunk                       19th   26th     0          all       private
     Thomas Lotze                          18th   21st     €0–€150    xxx       shared/wanted
     Sebastian Noack/Eyeo                  23th   26th     0          xxx       private
     Jon Sonesen/Eyeo                      23th   26th     0          xxx       private
