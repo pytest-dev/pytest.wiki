@@ -26,7 +26,7 @@ attendant planning:
     Holger Krekel                         18th   26th     0          no-pork   private         
     Omar Kohl                                             0          xxx       private
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
-    Oliver Bestwalter/Avira               19th   26th     0          xxx       private
+    Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
     Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby                19th   26th                xxx       private
