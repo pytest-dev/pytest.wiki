@@ -17,7 +17,7 @@ attendant planning:
     Andreas Pelme/Personalkollen          19th   26th     0          xxx       tba
     Ana Ribeiro                           20th   27th     €200       xxx       shared/wanted
     Brianna Laugher                     9/20th  25/26th  AU$2080*    xxx       shared/wanted
-    Bruno Oliveira                        17th   27th     $1022      xxx       private
+    Bruno Oliveira                        17th   27th     $1022      all       private
     Daniel Hahler                         18th   25th     €70        xxx       shared/wanted
     Danielle Jenkins/Splunk             
     Dave Hunt/Mozilla                     19th   25th     0          all       private
