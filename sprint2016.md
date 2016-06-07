@@ -29,7 +29,7 @@ attendant planning:
     Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
     Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
     Ronny Pfannschmidt/Redhat
-    Stephan Obermann/Dolby                19th   26th                xxx       private
+    Stephan Obermann/Dolby                19th   26th                all       private
     Andrzej Ostrowski/Dolby               19th   26th                xxx       private
     Steffen Allner/gocept                 19th   26th     0          all       private
     Tom Viner                             18th   25th     £101       all       tba
