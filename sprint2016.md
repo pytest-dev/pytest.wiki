@@ -34,7 +34,7 @@ attendant planning:
     Steffen Allner/gocept                 19th   26th     0          all       private
     Tom Viner                             18th   25th     £101       xxx       tba
     Vasily Kuznetsov/Eyeo                 19th   26th     0          vegetarian    private
-    Stefan Farmbauer                      19th   25th     0          vegetarian    private
+    Stefan Farmbauer                      19th   25th     0          vegan    private
     Ted Xiao/Splunk                       19th   26th     0          Call       private
     Thomas Lotze                          23th   26th     €0–€150    all       shared/wanted
     Sebastian Noack/Eyeo                  23th   26th     0          xxx       private
