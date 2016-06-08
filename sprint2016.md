@@ -22,7 +22,7 @@ attendant planning:
     Danielle Jenkins/Splunk               20th   26th     0          all       private
     Dave Hunt/Mozilla                     19th   25th     0          all       private
     Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
-    Floris Bruynooghe/Cobe.io              18h   26th     €203       xxx       shared/wanted (private possible)
+    Floris Bruynooghe/Cobe.io             18th   26th     €203       all       shared/wanted (private possible)
     Holger Krekel                         18th   26th     0          no-pork   private         
     Omar Kohl                                             0          xxx       private
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
