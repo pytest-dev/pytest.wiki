@@ -30,7 +30,7 @@ attendant planning:
     Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
     Ronny Pfannschmidt/Redhat
     Stephan Obermann/Dolby                19th   26th                all       private
-    Andrzej Ostrowski/Dolby               19th   26th                xxx       private
+    Andrzej Ostrowski/Dolby               19th   26th                all       private
     Steffen Allner/gocept                 19th   26th     0          all       private
     Tom Viner                             18th   25th     £101       all       tba
     Vasily Kuznetsov/Eyeo                 19th   26th     0          vegetarian    private
