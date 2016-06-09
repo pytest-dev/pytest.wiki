@@ -28,7 +28,7 @@ attendant planning:
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
     Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
     Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
-    Ronny Pfannschmidt/Redhat
+    Ronny Pfannschmidt/Redhat             19th   25th     0          no-pork   private
     Stephan Obermann/Dolby                19th   26th                all       private
     Andrzej Ostrowski/Dolby               19th   26th                all       private
     Steffen Allner/gocept                 19th   26th     0          all       private
