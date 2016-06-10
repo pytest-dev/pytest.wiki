@@ -14,11 +14,11 @@ attendant planning:
 
     name                                  arr    depart   travelcost food      accommodation
     ----------------------------------------------------------------------------------------------
-    Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+2 extra people 19th-26th
+    Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
     Ana Ribeiro/Mozilla(intern)           20th   26th     €200       all       shared/wanted
     Brianna Laugher                     9/20th  25/26th  AU$2080*    vegetarian       shared/wanted
     Bruno Oliveira                        17th   27th     $1022      all       private
-    Daniel Hahler                         18th   25th     €70        xxx       shared/wanted
+    Daniel Hahler                         18th   25th     €70        xxx       shared/wanted 18th, staying with andreas 19th-25th
     Danielle Jenkins/Splunk               20th   26th     0          all       private
     Dave Hunt/Mozilla                     19th   25th     0          all       private
     Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
