@@ -37,8 +37,8 @@ attendant planning:
     Ana Ribeiro/Mozilla(intern)           20th   26th     €200       all       shared/wanted
     Danielle Jenkins/Splunk               20th   26th     0          all       private
     Thomas Lotze                          23th   26th     €0–€150    all       shared/wanted
-    Sebastian Noack/Eyeo                  23th   26th     0          xxx       private
-    Jon Sonesen/Eyeo                      23th   26th     0          xxx       private
+    Sebastian Noack/Eyeo                  23th   26th     0          all       private
+    Jon Sonesen/Eyeo                      23th   26th     0          vegan     private
 
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
