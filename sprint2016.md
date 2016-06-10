@@ -17,7 +17,7 @@ attendant planning:
     Brianna Laugher                     9/20th  25/26th  AU$2080*    vegetarian       shared/wanted
     Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
     Bruno Oliveira                        17th   27th     $1022      all       private
-    Daniel Hahler                         18th   25th     €70        xxx       shared/wanted 18th, staying with andreas 19th-25th
+    Daniel Hahler                         18th   25th     €70        vegan     shared/wanted 18th, staying with andreas 19th-25th
     Floris Bruynooghe/Cobe.io             18th   26th     €203       all       shared/wanted (private possible)
     Holger Krekel                         18th   26th     0          no-pork   private         
     Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
