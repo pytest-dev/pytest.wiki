@@ -14,28 +14,28 @@ attendant planning:
 
     name                                  arr    depart   travelcost food      accommodation
     ----------------------------------------------------------------------------------------------
-    Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
-    Ana Ribeiro/Mozilla(intern)           20th   26th     €200       all       shared/wanted
     Brianna Laugher                     9/20th  25/26th  AU$2080*    vegetarian       shared/wanted
+    Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
     Bruno Oliveira                        17th   27th     $1022      all       private
     Daniel Hahler                         18th   25th     €70        xxx       shared/wanted 18th, staying with andreas 19th-25th
-    Danielle Jenkins/Splunk               20th   26th     0          all       private
-    Dave Hunt/Mozilla                     19th   25th     0          all       private
-    Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
     Floris Bruynooghe/Cobe.io             18th   26th     €203       all       shared/wanted (private possible)
     Holger Krekel                         18th   26th     0          no-pork   private         
+    Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
+    Dave Hunt/Mozilla                     19th   25th     0          all       private
     Omar Kohl                                             0          xxx       private
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
     Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
     Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
     Ronny Pfannschmidt/Redhat             19th   25th     0          no-pork   tba
+    Tom Viner                             18th   25th     £101       all       tba
+    Stefan Farmbauer                      19th   25th     0          vegan     private
     Stephan Obermann/Dolby                19th   26th                all       private
     Andrzej Ostrowski/Dolby               19th   26th                all       private
     Steffen Allner/gocept                 19th   26th     0          all       private
-    Tom Viner                             18th   25th     £101       all       tba
     Vasily Kuznetsov/Eyeo                 19th   26th     0          vegetarian    private
-    Stefan Farmbauer                      19th   25th     0          vegan    private
-    Ted Xiao/Splunk                       19th   26th     0          Call       private
+    Ted Xiao/Splunk                       19th   26th     0          all       private
+    Ana Ribeiro/Mozilla(intern)           20th   26th     €200       all       shared/wanted
+    Danielle Jenkins/Splunk               20th   26th     0          all       private
     Thomas Lotze                          23th   26th     €0–€150    all       shared/wanted
     Sebastian Noack/Eyeo                  23th   26th     0          xxx       private
     Jon Sonesen/Eyeo                      23th   26th     0          xxx       private
@@ -68,6 +68,13 @@ the public transport system after you arrived (marked as "+city" on your
 train ticket). If you need help contact holger. 
 
 
+## coding with conduct
+
+If any issues in terms of feeling harrassed arise you can talk
+to Holger or Brianna privately, they will be around.  Please
+also read the Python Software Foundations "code of conduct"
+https://www.python.org/psf/codeofconduct/ which is effective for this
+testing sprint.
 
 ## Food
 
