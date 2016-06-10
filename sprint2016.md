@@ -25,7 +25,7 @@ attendant planning:
     Omar Kohl                                             0          xxx       private
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
     Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
-    Raphael Pierzina/FanDuel              19th   25th     0          xxx       private
+    Raphael Pierzina/FanDuel              19th   25th     0          vegetarian       private
     Ronny Pfannschmidt/Redhat             19th   25th     0          no-pork   tba
     Tom Viner                             18th   25th     £101       all       tba
     Stefan Farmbauer                      19th   25th     0          vegan     private
