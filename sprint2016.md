@@ -41,6 +41,8 @@ attendant planning:
     Sebastian Noack/Eyeo                  23th   26th     0          all       private
     Jon Sonesen/Eyeo                      23th   26th     0          vegan     private
 
+    Stefan Zimmermann/ADVA                20th   24/25th  0          all       private
+
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
 ## Sprint place 
