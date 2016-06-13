@@ -21,7 +21,7 @@ attendant planning:
     Daniel Hahler                         18th   25th     €70        vegan     shared/wanted 18th, staying with andreas 19th-25th
     Floris Bruynooghe/Cobe.io             18th   26th     €203       all       shared/wanted (private possible)
     Holger Krekel                         18th   26th     0          no-pork   private
-    Tom Viner                             18th   25th     £101       all       private
+    Tom Viner                             18th   25th     £101+train all       private
     Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
     Dave Hunt/Mozilla                     19th   25th     0          all       private
     Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
