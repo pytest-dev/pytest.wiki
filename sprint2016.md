@@ -12,37 +12,36 @@ Some hints on the columns for the table below:
 
 attendant planning:
 
-    name                                  arr    depart   travelcost food      accommodation
-    ----------------------------------------------------------------------------------------------
-    Brianna Laugher                     9/20th  25/26th  AU$2080*    vegetarian       shared/wanted
-    Florian Bruhin                        16th   29th     40-50 EUR  all       at Holger's place
-    Omar Kohl                             16th   26th     0          nothing   private
-    Bruno Oliveira                        17th   27th     $1022      all       private
-    Daniel Hahler                         18th   25th     €70        vegan     shared/wanted 18th, staying with andreas 19th-25th
-    Floris Bruynooghe/Cobe.io             18th   26th     €203       all       shared/wanted (private possible)
-    Holger Krekel                         18th   26th     0          no-pork   private
-    Tom Viner                             18th   25th     £101+train all       private
-    Andreas Pelme/Personalkollen          19th   26th     0          all       has room for myself+1 extra person 19th-26th
-    Dave Hunt/Mozilla                     19th   25th     0          all       private
-    Oleg Pidsadnyi/Paylogic               19th   25th     0-€125     xxx       shared/wanted
-    Oliver Bestwalter/Avira               19th   26th     0          no-meat   private
-    Raphael Pierzina/FanDuel              19th   25th     0          vegetarian       private
-    Ronny Pfannschmidt/Redhat             19th   25th     0          no-pork   tba
-    Stefan Farmbauer                      19th   25th     0          vegan     private
-    Stephan Obermann/Dolby                19th   26th                all       private
-    Andrzej Ostrowski/Dolby               19th   26th                all       private
-    Steffen Allner/gocept                 19th   26th     0          all       private
-    Vasily Kuznetsov/Eyeo                 19th   26th     0          vegetarian    private
-    Ted Xiao/Splunk                       19th   26th     0          all       private
-    Ana Ribeiro/Mozilla(intern)           20th   26th     €200       all       shared/wanted
-    Danielle Jenkins/Splunk               20th   26th     0          all       private
-    Florian Schulze                       21st?  24th?    0          all       shared/wanted
-    Thomas Lotze                          23th   26th     €0–€150    all       shared/wanted
-    Sebastian Noack/Eyeo                  23th   26th     0          all       private
-    Jon Sonesen/Eyeo                      23th   26th     0          vegan     private
-
-    Stefan Zimmermann/ADVA                20th   24/25th  0          all       private
-
+    name                          arr    depart travelcost  food       accommodation
+    -------------------------------------------------------------------------------------
+    Brianna Laugher             9/20th  25/26th  AU$2080*  vegetarian  w/hpk
+    Florian Bruhin                16th   29th    €40-50      all       w/hpk
+    Omar Kohl                     16th   26th    0           nothing   private
+    Bruno Oliveira                17th   27th    $1022       all       private
+    Daniel Hahler                 18th   25th    €70         vegan     shared/wanted 18th, w/pelme 19th-25th
+    Floris Bruynooghe/Cobe.io     18th   26th    €203        all       shared/wanted (private possible)
+    Holger Krekel                 18th   26th    0           no-pork   private
+    Tom Viner                     18th   25th    £101+train  all       private
+    Andreas Pelme/Personalkollen  19th   26th    0           all       shared +1 spare 19th-26th
+    Dave Hunt/Mozilla             19th   25th    0           all       private
+    Oleg Pidsadnyi/Paylogic       19th   25th    0-€125      xxx       shared/wanted
+    Oliver Bestwalter/Avira       19th   26th    0           no-meat   private
+    Raphael Pierzina/FanDuel      19th   25th    0         vegetarian  private
+    Ronny Pfannschmidt/Redhat     19th   25th    0           no-pork   tba
+    Stefan Farmbauer              19th   25th    0           vegan     private
+    Stephan Obermann/Dolby        19th   26th                all       private
+    Andrzej Ostrowski/Dolby       19th   26th                all       private
+    Steffen Allner/gocept         19th   26th    0           all       private
+    Vasily Kuznetsov/Eyeo         19th   26th    0         vegetarian  private
+    Ted Xiao/Splunk               19th   26th    0           all       private
+    Ana Ribeiro/Mozilla(intern)   20th   26th    €200        all       w/hpk
+    Danielle Jenkins/Splunk       20th   26th    0           all       private
+    Stefan Zimmermann/ADVA        20th   24/25th 0           all       private
+    Florian Schulze               21st?  24th?   0           all       shared/wanted
+    Thomas Lotze                  23th   26th    €0–€150     all       shared/wanted
+    Sebastian Noack/Eyeo          23th   26th    0           all       private
+    Jon Sonesen/Eyeo              23th   26th    0           vegan     private
+    
 \* These are my flights to/from Europe, but (1) they were not the cheapest fare (cheapest was AU$1400) and (2) I am spending additional time travelling, so I would not expect to be reimbursed the full amount. -Brianna
 
 ## Sprint place 
