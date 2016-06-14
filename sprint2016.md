@@ -37,7 +37,7 @@ attendant planning:
     Ana Ribeiro/Mozilla(intern)   20th   26th    €200        all       w/hpk
     Danielle Jenkins/Splunk       20th   26th    0           all       private
     Stefan Zimmermann/ADVA        20th   24/25th 0           all       private
-    Florian Schulze               21st?  24th?   0           all       shared/wanted
+    Florian Schulze               21st   24th    0           all       shared/wanted
     Thomas Lotze                  23th   26th    €0–€150     all       shared/wanted
     Sebastian Noack/Eyeo          23th   26th    0           all       private
     Jon Sonesen/Eyeo              23th   26th    0           vegan     private
