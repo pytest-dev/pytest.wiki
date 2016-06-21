@@ -14,7 +14,7 @@ attendant planning:
 
     name                          arr    depart travelcost  food       accommodation
     -------------------------------------------------------------------------------------
-    Brianna Laugher             9/20th  25/26th  AU$2080*  vegetarian  w/hpk
+    Brianna Laugher             9/20th   25th    AU$2080*  vegetarian  w/hpk
     Florian Bruhin                16th   29th    €40-50      all       w/hpk
     Omar Kohl                     16th   26th    0           nothing   private
     Bruno Oliveira                17th   27th    $1022       all       private
