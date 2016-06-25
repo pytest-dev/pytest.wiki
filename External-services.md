@@ -1,9 +1,9 @@
 A page to list who has access to various external services
 
 
-## DNS
+## DNS (GoDaddy)
 
-* hpk
+* hpk, flub, florian (the compiler)
 
 ## travis
 
