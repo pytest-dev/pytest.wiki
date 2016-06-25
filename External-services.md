@@ -22,3 +22,9 @@ hpk, nicoddemus, flub, pfctdayelise
 Reports on test coverage. https://coveralls.io/github/pytest-dev/pytest
 
 maybe no one has access? connected via travis
+
+## twitter
+
+https://twitter.com/pytestdotorg
+
+@pfctdayelise, (via tweetdeck) @hpk42 @hackebrot @the_compiler
