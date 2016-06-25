@@ -10,6 +10,8 @@ With pytest 3.0 the aim is to refactor the documentation to make it more accessi
 
 Docs are automatically built on commit and hosted at http://pytest.readthedocs.io/en/latest/
 
+Docs are built using Sphinx and [RST markup](http://www.sphinx-doc.org/en/stable/rest.html).
+
 `pip install -r requirements-docs.txt`
 
 `make html` uses sphinx to build locally
@@ -44,7 +46,14 @@ Side bar links:
 
 **Contributor**: Someone who may contribute to the pytest project.
 
+## Sphinx tips
+
+Add this line to the top of your file and then an index will be automatically generated:
+
+`.. index:: topic 1, topic 2, topic 3`
+
 ## Questions
 
 * How to invite more people to contribute and coordinate well?
 * How to make sure no existing content is lost in transfer/reorg?
+* How to handle breaking links?
