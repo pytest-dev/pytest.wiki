@@ -1,5 +1,7 @@
 Branch: reorganize-docs
 
+Preview: http://pytest.readthedocs.io/en/reorganize-docs/new-docs/
+
 With pytest 3.0 the aim is to refactor the documentation to make it more accessible. Central concepts:
 
 * Some docs for specific audiences
@@ -109,6 +111,10 @@ Especially for this section, aim to explain the context of the problem. Why do y
 Add this line to the top of your file and then an index will be automatically generated:
 
 `.. index:: topic 1, topic 2, topic 3`
+
+## TODOs
+
+* Actually get sphinx to build an index
 
 ## Questions
 
