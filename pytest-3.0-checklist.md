@@ -14,7 +14,7 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 - [ ] fixture conftest sharing / fixture namespace control, draft/suggestion document
 - [ ] merged fixtures becomes a doc draft (Raphael, Holger)
 - [ ] introduce deprecation docs based on Oliver's sprint lightning talk
-- [ ] new option "--override-ini|-o ININAME=INIVALUE" to overrides ini values from the command line
+- [ ] new option ``--override-ini|-o ININAME=INIVALUE`` to overrides ini values from the command line
       so that one can do e.g. ``-o xfail_strict=True``.  We don't change the default (Omar, Ted, Daniel)
 - [ ] see about issuing a deprecation warning for yielding test functions
 - [ ] remove reinterp assert (Floris)
