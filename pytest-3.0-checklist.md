@@ -23,4 +23,4 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 ## Maybe
 
 - [ ] invocation-scope: e.g. monkeypatch and mocker would be useable
-      from any scope. Will be marked experimental for 3.0. (Bruno) @nicoddemus
+      from any scope. Will be marked experimental for 3.0. (Bruno)
