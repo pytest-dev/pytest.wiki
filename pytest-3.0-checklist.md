@@ -4,10 +4,10 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 
 ## Definitely
 
-- [ ] --setup-only, --setup-plan options
+- [ ] ``--setup-only``, ``--setup-plan`` options
 - [ ] reporting hooks for fixture setup/teardown (Steffen, Danielle)
 - [X] new main entry point pytest (and py.test)
-- [X] remove py.test-X* entrypoints
+- [X] remove ``py.test-X*`` entrypoints
 - [ ] doc restructuring
 - [X] display pytest warnings by default
 - [ ] remove all deprecated command line options for 3.0 (Farmer)
@@ -15,7 +15,7 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 - [ ] merged fixtures becomes a doc draft (Raphael, Holger)
 - [ ] introduce deprecation docs based on Oliver's sprint lightning talk
 - [ ] new option "--override-ini|-o ININAME=INIVALUE" to overrides ini values from the command line
-      so that one can do e.g. "-o xfail_strict=True".  We don't change the default (Omar, Ted, Daniel)
+      so that one can do e.g. ``-o xfail_strict=True``.  We don't change the default (Omar, Ted, Daniel)
 - [ ] see about issuing a deprecation warning for yielding test functions
 - [ ] remove reinterp assert (Floris)
 
