@@ -4,7 +4,7 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 
 ## Definitely
 
-- [X] ``--setup-only``, ``--setup-plan`` options
+- [X] ``--setup-show``,``--setup-only``, ``--setup-plan`` options
 - [ ] reporting hooks for fixture setup/teardown (Steffen, Danielle)
 - [X] new main entry point pytest (and py.test)
 - [X] remove ``py.test-X*`` entrypoints
