@@ -24,3 +24,5 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 
 - [ ] invocation-scope: e.g. monkeypatch and mocker would be useable
       from any scope. Will be marked experimental for 3.0. (Bruno)
+
+Issues and PRs for the 3.0 milestone: https://github.com/pytest-dev/pytest/milestone/2  (42 currently!)
