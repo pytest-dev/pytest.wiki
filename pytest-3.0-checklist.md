@@ -16,8 +16,8 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 - [ ] introduce deprecation docs based on lightning talk (Oliver)
 - [X] new option ``--override-ini|-o ININAME=INIVALUE`` to overrides ini values from the command line
       so that one can do e.g. ``-o xfail_strict=True``.  We don't change the default (Omar, Ted, Daniel)
-- [ ] issue deprecation warning for yielding test functions (bruno)
-- [ ] issue deprecation warning `pytest_funcarg_` fixtures (bruno) ([#1684](https://github.com/pytest-dev/pytest/issues/1684))
+- [X] issue deprecation warning for yielding test functions (bruno)
+- [X] issue deprecation warning `pytest_funcarg_` fixtures (bruno) ([#1684](https://github.com/pytest-dev/pytest/issues/1684))
 - [ ] remove reinterpret assert (Floris)
 
 ## Maybe
