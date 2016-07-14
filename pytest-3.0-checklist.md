@@ -19,10 +19,7 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 - [X] issue deprecation warning for yielding test functions (bruno)
 - [X] issue deprecation warning `pytest_funcarg_` fixtures (bruno) ([#1684](https://github.com/pytest-dev/pytest/issues/1684))
 - [ ] remove reinterpret assert (Floris)
-
-## Maybe
-
 - [ ] invocation-scope: e.g. monkeypatch and mocker would be useable
-      from any scope. Will be marked experimental for 3.0. (Bruno)
+      from any scope. Will be marked experimental for 3.0. (In review, Bruno)
 
 Issues and PRs for the 3.0 milestone: https://github.com/pytest-dev/pytest/milestone/2  (42 currently!)
