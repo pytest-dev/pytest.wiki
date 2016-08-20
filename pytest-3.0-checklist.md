@@ -1,17 +1,20 @@
-# pytest 3.0 checklist
+# pytest 3.0 was released August 19, 2016
 
-The following changes will be part of the 3.0 release as discussed at the pytest sprint 2016 in Freiburg.
+try it out:
 
-## Definitely
+    pip install -U pytest
+    pytest  # Yes - that's no typo #dropthedot :)
+
+See what else is new here: http://blog.pytest.org
+
+## Old checklist (for posterity)
 
 - [X] ``--setup-show``,``--setup-only``, ``--setup-plan`` options
 - [X] reporting hooks for fixture setup/teardown (Steffen, Danielle)
 - [X] new main entry point pytest (and py.test)
 - [X] remove ``py.test-X*`` entrypoints
-- [ ] doc restructuring
 - [X] display pytest warnings by default
 - [X] remove all deprecated command line options for 3.0 (Farmer)
-- [ ] fixture conftest sharing / fixture namespace control, draft/suggestion document
 - [X] merged fixtures becomes a doc draft (Raphael, Holger)
 - [X] introduce deprecation docs based on lightning talk (Oliver)
 - [X] new option ``--override-ini|-o ININAME=INIVALUE`` to overrides ini values from the command line
@@ -21,5 +24,9 @@ The following changes will be part of the 3.0 release as discussed at the pytest
 - [x] remove reinterpret assert (Floris)
 - [x] invocation-scope: e.g. monkeypatch and mocker would be useable
       from any scope. Will be marked experimental for 3.0. (In review, Bruno)
+- [X] Issues and PRs for the 3.0 milestone: https://github.com/pytest-dev/pytest/milestone/2  (42 currently!)
 
-Issues and PRs for the 3.0 milestone: https://github.com/pytest-dev/pytest/milestone/2  (42 currently!)
+## Posptoned to 3.1
+
+- [ ] doc restructuring
+- [ ] fixture conftest sharing / fixture namespace control, draft/suggestion document
