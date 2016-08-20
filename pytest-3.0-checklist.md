@@ -22,11 +22,11 @@ See what else is new here: http://blog.pytest.org
 - [X] issue deprecation warning for yielding test functions (bruno)
 - [X] issue deprecation warning `pytest_funcarg_` fixtures (bruno) ([#1684](https://github.com/pytest-dev/pytest/issues/1684))
 - [x] remove reinterpret assert (Floris)
-- [x] invocation-scope: e.g. monkeypatch and mocker would be useable
-      from any scope. Will be marked experimental for 3.0. (In review, Bruno)
 - [X] Issues and PRs for the 3.0 milestone: https://github.com/pytest-dev/pytest/milestone/2  (42 currently!)
 
 ## Posptoned to 3.1
 
 - [ ] doc restructuring
 - [ ] fixture conftest sharing / fixture namespace control, draft/suggestion document
+- [ ] invocation-scope: e.g. monkeypatch and mocker would be useable
+      from any scope. Pulled back right before 3.0 due to introducing some subtle regressions.
