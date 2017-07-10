@@ -6,7 +6,7 @@ Following our deprecation policy, we should aim to keep features for *at least* 
 
 ## Yield tests
 
-Deprecated in **3.0.0**, expected to be removed in **4.0**.
+Deprecated in **3.0**, expected to be removed in **4.0**.
 
 ## Old style classes
 
