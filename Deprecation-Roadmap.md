@@ -18,6 +18,10 @@ Deprecated in **3.2**.
 
 Deprecated in **3.0**.
 
+### pytest-namespace hook
+
+deprecated in **3.2**
+
 ### Marks in parameter sets 
 
 Deprecated in **3.2**.
