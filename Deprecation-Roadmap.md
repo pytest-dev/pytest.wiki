@@ -31,3 +31,10 @@ Deprecated in **3.2**.
 Deprecated in **3.0**. 
 
 See [#830](https://github.com/pytest-dev/pytest/issues/830) for more information. Suggested alternative: [pytest-tap](https://pypi.python.org/pypi/pytest-tap/).
+
+
+### pytest_plugins in non-toplevel conftests
+
+there is a deep conceptual confusion as conftests themselfes are activated/deactivatd based on path, but the plugins they depend on arent
+
+Deprecated in **??**
