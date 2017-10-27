@@ -2,10 +2,6 @@ This page lists deprecated features and when we plan to remove them. It is impor
 
 Following our deprecation policy, we should aim to keep features for *at least* two minor versions after it was considered deprecated.
 
-## py26 ?
-
-We will drop support for Python 2.6 as soon as [pip does](https://github.com/pypa/pip/pull/4343), which will happen with pip 10.0.
-
 ## 3.4
 
 ### Old style classes
