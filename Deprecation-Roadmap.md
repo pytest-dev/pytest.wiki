@@ -32,6 +32,10 @@ Deprecated in **3.0**.
 
 See [#830](https://github.com/pytest-dev/pytest/issues/830) for more information. Suggested alternative: [pytest-tap](https://pypi.python.org/pypi/pytest-tap/).
 
+### RemovedInPytest4Warning
+
+Every code which issues the `RemovedInPytest4Warning` should be removed.
+
 
 ### pytest_plugins in non-toplevel conftests
 
