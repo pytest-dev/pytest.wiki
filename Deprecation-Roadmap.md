@@ -35,6 +35,6 @@ Every code which issues the `RemovedInPytest4Warning` should be removed.
 
 ### pytest_plugins in non-toplevel conftests
 
-there is a deep conceptual confusion as conftests themselfes are activated/deactivatd based on path, but the plugins they depend on arent
+There is a deep conceptual confusion as `conftest.py` files themselves are activated/deactivated based on path, but the plugins they depend on aren't.
 
 Deprecated in **??**
