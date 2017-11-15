@@ -37,4 +37,4 @@ Every code which issues the `RemovedInPytest4Warning` should be removed.
 
 There is a deep conceptual confusion as `conftest.py` files themselves are activated/deactivated based on path, but the plugins they depend on aren't.
 
-Deprecated in **??**
+Not yet officially deprecated.
