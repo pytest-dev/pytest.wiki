@@ -1,1 +1,1 @@
-![pytest](http://pytest.org/latest/_static/pytest1.png)
+![pytest](https://docs.pytest.org/en/stable/_static/pytest1.png)
