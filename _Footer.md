@@ -1,4 +1,1 @@
-![pytest](https://docs.pytest.org/en/stable/_static/pytest1.png)
-
-Reference:
-https://docs.pytest.org/en/stable/contents.html#
+![pytest](https://docs.pytest.org/en/stable/_static/pytest1.png) [Reference docs](https://docs.pytest.org/en/stable/contents.html)
